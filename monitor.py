@@ -2031,7 +2031,7 @@ DB_CONFIG = {
     'port': 5432,
     'database': 'polymarket',
     'user': 'postgres',
-    'password': ''  
+    'password': 'postgres'  
 }
 
 
