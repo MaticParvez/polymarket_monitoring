@@ -2763,10 +2763,9 @@ _Report generated at {datetime.utcnow().strftime('%H:%M:%S UTC')}_
             print(f"Telegram error: {e}")
 
 
-# ================= MONITOR PRINCIPAL =================
 def main():
     print("="*70)
-    print("🚀 Polymarket Relayer Monitor - Database Version com Checkpoint Automático")
+    print("🚀 Polymarket Relayer Monitor")
     print("="*70)
 
     if db.conn:
